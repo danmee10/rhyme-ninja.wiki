@@ -32,9 +32,7 @@ In the previous step, I reference a user.  While I did implement a `User` model,
 I’m realizing now that there is a small issue with this implementation.  If a user authenticates with a provider, signs out and allows the session to expire, they will create a new user record if they tried to authenticate with a different provider instead of that Authorization being added to their existing User record…This might be an edge case, and would definitely be tricky to defend against, since there is currently no way to associate a new `provider` with an existing `user` unless they are logged in.
 
 
-***RECAP:***
-
-The above steps require the following to exist in my app…
+***Breakdown:***
 
 1. A link to `/auth/:provider`.
 2. A route matching the callback I declared with the various providers mapping to the `sessions#create` action.
