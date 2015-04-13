@@ -25,7 +25,7 @@ The `create` action that this tutorial describes first checks to see if someone 
 
 ###Step 4, The Models:
 
-In the previous step, I reference a user.  While I did implement a `User` model, and associated table in the db, its only column (at this point) is of type string and called name.  The actual authentication data (`uid` and `provider`) is stored in a table called `Authorization`.  A `User` has many `Authorizations`, and an `Authorization` `belongs_to` a `User`.  This is how a single user can utilize features offered by multiple providers.  
+In the previous step, I reference a user.  While I did implement a `User` model, and associated table in the db, its only column (at this point) is `name:string`.  The actual authentication data (`uid` and `provider`) is stored in a table called `Authorization`.  A `User` has many `Authorizations`, and an `Authorization` `belongs_to` a `User`.  This is how a single user can utilize features offered by multiple providers.  
 
 **GOTCHA**
 
