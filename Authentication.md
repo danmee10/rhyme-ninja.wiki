@@ -15,7 +15,7 @@ OmniAuth abstracts essentially this whole process away into a simple get request
 
 ###Step 2, The Callback:
 
-Submitting the form on the provider's page will trigger a redirect to the url that you provided that provider when you set up your app (back when you were getting the key/secret).  I went with the one that is recommended in the OmniAuth README, `/auth/:provider/callback`.  In my `routes.rb` file I mapped this route to the `sessions#create` action.
+Submitting the form on the provider's page will trigger a redirect to the url that you gave that provider when you set up your app (back when you were getting the key/secret).  I went with the one that is recommended in the OmniAuth README, `/auth/:provider/callback`.  In my `routes.rb` file I mapped this route to the `sessions#create` action.
 
 ###Step 3, The Action:
 
