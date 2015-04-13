@@ -5,7 +5,7 @@ The process for incorporating different strategies is fairly simple.  I chose 5 
 1. add gem
 2. add line in `config/initializers/omniauth.rb`
 
-Thats a bit of an oversimplification.  That second step requires that you first set up your app on the providers site, and retrieve a key and secret that will allow your application to exchange information with it.  I chose to use the Figaro gem to store the key/secret values, so that they could easily be referenced through the ENV hash, without risking accidently committing them.
+That's a bit of an oversimplification.  That second step requires that you first set up your app on the providers site, and retrieve a key and secret that will allow your application to exchange information with it.  I chose to use the Figaro gem to store the key/secret values, so that they could easily be referenced through the ENV hash, without risking accidently committing them.
 
 Those are the two steps needed for adding any individual strategy, but there are a few core routes/controller actions/models that are needed to request/accept/persist user data in general.
 
