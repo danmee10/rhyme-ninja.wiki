@@ -19,7 +19,7 @@ Submitting the form on the provider's page will trigger a redirect to the url th
 
 ###Step 3, The Action:
 
-The OmniAuth gem takes all the information provided by the provider and injects it into the ENV hash with the key `omniauth.auth`.  Now, there are probably an infinite number of ways one could persist this data, but I went with a technique that is described in a [tutorial](http://blog.railsrumble.com/2010/10/08/intridea-omniauth/) that was referenced on the OmniAuth wiki.
+The OmniAuth gem takes all the information provided by the provider and injects it into the `ENV` hash with the key `omniauth.auth`.  Now, there are probably an infinite number of ways one could persist this data, but I went with a technique that is described in a [tutorial](http://blog.railsrumble.com/2010/10/08/intridea-omniauth/) that was referenced on the OmniAuth wiki.
 
 The `create` action that this tutorial describes first checks to see if someone with the `uid` and `provider` that was passed into the `env[‘omniaith.auth’]` hash exists in the db.  If none exists, one is created, and either way that user is set as an instance variable in the ApplicationController and its `id` is saved to the `session[:user_id]`.
 
