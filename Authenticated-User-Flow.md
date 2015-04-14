@@ -16,7 +16,7 @@ I installed that third one through [rails-assets](https://github.com/rails-asset
 
 **File Structure**
 
-The next thing I did was create the core Angular module and declare its dependencies.  I should mention here that I’m trying something new by nesting all of my Angular code in a sub-directory of javascripts to keep everything together.  Within this directory there will be subdirectories organized by feature, not by the type of files it contains (an idea I got from reading a ([post](https://www.airpair.com/angularjs/posts/top-10-mistakes-angularjs-developers-make#1-mvc-directory-structure)) from Mark Meyer).   
+The next thing I did was create the core Angular module and declare its dependencies.  I should mention here that I’m trying something new by nesting all of my Angular code in a sub-directory of javascripts to keep everything together.  Within this directory there will be subdirectories organized by feature, not by the type of files it contains (an idea I got from reading a [post](https://www.airpair.com/angularjs/posts/top-10-mistakes-angularjs-developers-make#1-mvc-directory-structure) from Mark Meyer).   
 
 **Routing**
 
