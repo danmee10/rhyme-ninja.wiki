@@ -28,7 +28,7 @@ Once I had access to the core module, I got into routing.  I’m trying somethin
 
 **Basic App**
 
-The initial create page would be a form with fields for a title and rhyme body.  The edit page will be the heart of the application.  This page will expose all the tools that will allow a `User` to transform their initial text into a rhyme.  For the moment, however, it will just display the initial text on the left of the page, and form on the right with the rhymed text (initially the same as the initial text) and allow them to change it manually.  Clicking save on this form will make an ajax request to the rhymes controller, updating the rhyme.  The view page simply displays a list of the titles of all their rhymes.
+The initial create page will be a form with fields for a title and rhyme body.  The edit page will be the heart of the application.  This page will expose all the tools that will allow a `User` to transform their initial text into a rhyme.  For the moment, however, it will just display the initial text on the left of the page, and form on the right with the rhymed text (initially the same as the initial text) and allow them to change it manually.  Clicking save on this form will make an ajax request to the rhymes controller, updating the rhyme.  The view page simply displays a list of the titles of all their rhymes.
 
 ***Gotchas***
 
