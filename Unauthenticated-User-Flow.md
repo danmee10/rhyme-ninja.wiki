@@ -1,4 +1,6 @@
-I'm going to take a break from testing for a moment to address some of the issues I discovered through writing model specs. Currently, a new User record is saved to the database every time the root of the application is hit, and a new Rhyme record is saved every time someone clicks on the 'Enter the Ninja' button on that page.  These actions do not require an account, and therefore represent a vulnerability to anyone wishing to fill up my database with nonsense.
+I'm going to take a break from testing for a moment to address some of the issues I discovered while writing model specs. 
+
+Currently, a new User record is saved to the database every time the root of the application is hit, and a new Rhyme record is saved every time someone clicks on the 'Enter the Ninja' button on that page.  These actions do not require an account, and therefore represent a vulnerability to anyone wishing to fill up my database with nonsense.
 
 I still want anonymous users to be able to use the Ninja, and I want whatever they create with it to be available to them in their account if they create one during the same session.  I don't want to save this information in memory for the same reason I don't want it persisted to my database, so the only option I can see is to store it on their browser in a cookie.
 
