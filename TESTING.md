@@ -17,7 +17,7 @@ To start, I added some gems...
 - [RSpec](https://github.com/rspec/rspec-rails)
 - [Capybara](https://github.com/jnicklas/capybara)
 
-Pry and factory_girl were no brainers for me.  I’ve used them on every project that I’ve worked on and couldn’t imagine debugging specs and dealing with AR object dependencies without them.  I prefer RSpec to [minitest](https://github.com/seattlerb/minitest) solely because I don’t like typing underscores, and for no other reason.  I'm still not sure about Capybara...I like it for feature specs, but I don't really like feature specs.  They're slow, and since most of that functionality will be covered by my JS specs, I'm not sure if I'll use it. 
+Pry and factory_girl were no brainers for me.  I’ve used them on every project that I’ve worked on and couldn’t imagine debugging specs and dealing with AR object dependencies without them.  I prefer RSpec to [minitest](https://github.com/seattlerb/minitest) solely because I don’t like typing underscores, and for no other reason.  I'm still not sure about Capybara...I like it for integration specs, but I don't really like integration specs.  They're slow, and since most of that functionality will be covered by my JS specs, I'm not sure if I'll use it. 
 
 ###Model Specs
 
